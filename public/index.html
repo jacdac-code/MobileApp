@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Message My Wife</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape--one"></div>
+    <div class="bg-shape bg-shape--two"></div>
+
+    <main class="shell">
+      <section class="card reveal">
+        <p class="eyebrow">Personal Messenger</p>
+        <h1>Text your wife in one tap.</h1>
+        <p class="subtext">
+          Keep it simple: write the note, send it, done. This app can run in mock mode for testing or send real SMS through Twilio.
+        </p>
+
+        <form id="sms-form" class="composer">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            maxlength="1000"
+            placeholder="Hey love, I'll be home at 6:30."
+            required
+          ></textarea>
+
+          <div class="composer-footer">
+            <span id="char-count">0 / 1000</span>
+            <button id="send-btn" type="submit">Send SMS</button>
+          </div>
+        </form>
+
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="card card--side reveal reveal-delay">
+        <h2>System Status</h2>
+        <div class="meta-grid">
+          <div>
+            <p class="meta-label">Mode</p>
+            <p id="mode" class="meta-value">Loading...</p>
+          </div>
+          <div>
+            <p class="meta-label">Recipient</p>
+            <p id="recipient" class="meta-value">Loading...</p>
+          </div>
+        </div>
+
+        <h3>Recent Activity</h3>
+        <ul id="activity" class="activity-list">
+          <li>Loading...</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

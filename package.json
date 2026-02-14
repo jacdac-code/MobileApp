@@ -1,0 +1,14 @@
+{
+  "name": "wife-text-web-app",
+  "version": "1.0.0",
+  "description": "Web app to send SMS messages to your wife using Twilio or mock mode",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
